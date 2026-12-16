@@ -31,9 +31,9 @@ Security beyond `@login_required`. JWT rotation with blacklisting. Role-based ac
 
 #### What I'm learning
 
-CropAI, a crop yield prediction system, is live: XGBoost for prediction, a LoRA fine-tuned Qwen model with FAISS retrieval for recommendations, deployed on Azure. Shipping it forced me to figure out what actually happens when you embed a model in a Django app.
+I built CropAI to explore how weather and crop data could support harvest decisions for Kenyan smallholder farmers. I deployed the Django backend on Azure and built an XGBoost pipeline for yield estimation. I tested a fine-tuned Qwen model with FAISS retrieval separately in a local prototype.
 
-The model itself was the easy part. Data pipelines, versioning, inference latency. And handling the case where the model is wrong and the user needs to know that. That's the part I'm still working through.
+Most of the yield models performed worse when I tested them on counties they hadn't seen. That's the part I'm still working through: when to show an estimate and when to fall back to simpler guidance.
 
 #### Working with me
 
